@@ -1,0 +1,7 @@
+#!/bin/sh
+cd "/home/asugan/Games/MountBlade Warband" || exit 1
+export WINEPREFIX="$HOME/.wine_warband"
+export WINEARCH=win32
+export WINEDEBUG=-all
+export WINEDLLOVERRIDES="winegstreamer=d;dxdiagn=d;devenum=d;msvfw32=d"
+exec wine "/home/asugan/Games/MountBlade Warband/WSELoader.exe"

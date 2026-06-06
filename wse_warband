@@ -1,0 +1,12 @@
+#!/bin/sh
+cd "/home/asugan/Games/MountBlade Warband" || exit 1
+export STEAM_COMPAT_CLIENT_INSTALL_PATH="$HOME/.steam/debian-installation"
+export STEAM_COMPAT_DATA_PATH="$HOME/.steam/debian-installation/steamapps/compatdata/48700"
+export SteamAppId=48700
+export SteamGameId=48700
+export PROTON_NO_FSYNC=1
+export PROTON_NO_ESYNC=1
+export WINEDEBUG=-all
+export WINEDLLOVERRIDES="winegstreamer=d;dxdiagn=d;devenum=d;msvfw32=d"
+exec "$HOME/.steam/debian-installation/compatibilitytools.d/GE-Proton9-1/proton" run "/home/asugan/Games/MountBlade Warband/WSELoader.exe"
+
